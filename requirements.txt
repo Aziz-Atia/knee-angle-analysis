@@ -1,0 +1,10 @@
+# Python 3.11 (tested with 3.11.13 on macOS 14.5, Apple M1)
+mediapipe==0.10.21
+protobuf>=4.25.3,<5
+opencv-python==4.11.0.86
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+pandas==3.0.6
+scipy==1.17.1
+matplotlib==3.11.2
+pingouin==0.6.1

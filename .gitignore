@@ -1,0 +1,15 @@
+# No participant media, frames or derived data in this repository
+videos/
+manual/
+outputs/
+models/
+*.mp4
+*.mov
+*.MOV
+*.png
+*.jpg
+*.jpeg
+*.onnx
+.venv/
+__pycache__/
+.DS_Store
